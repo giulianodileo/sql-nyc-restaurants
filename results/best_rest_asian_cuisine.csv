@@ -1,0 +1,5 @@
+name,neighborhood,cuisine,review,price,health
+Amber Flame,Chinatown,Chinese,5.0,$$$$,B
+Basil & Lime,Queens,Indian,4.9,$$$$,B
+Pearl Kitchen,Brooklyn,Japanese,4.9,$,C
+Velvet Spoon,Brooklyn,Korean,4.8,$$,NULL

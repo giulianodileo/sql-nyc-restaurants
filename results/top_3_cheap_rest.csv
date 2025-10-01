@@ -1,0 +1,19 @@
+name,neighborhood,cuisine,review,price,health
+Pearl Kitchen,Brooklyn,Japanese,4.9,$,C
+Farmhouse Grill,Chinatown,Steak,4.3,$,C
+La Vita,Downtown,Indian,4.1,$,B
+
+name,neighborhood,cuisine,review,price,health
+Curry Lane,Brooklyn,Mediterranean,4.8,$$,A
+Velvet Spoon,Brooklyn,Korean,4.8,$$,NULL
+Harlem Eats,Brooklyn,Vegetarian,4.6,$$,C
+
+name,neighborhood,cuisine,review,price,health
+Amber Bistro,Midtown,Chinese,4.9,$$$,C
+Metro Deli,Uptown,Soul Food,4.4,$$$,C
+Soulful Eats,Downtown,Steak,4.2,$$$,C
+
+name,neighborhood,cuisine,review,price,health
+Amber Flame,Chinatown,Chinese,5.0,$$$$,B
+Basil & Lime,Queens,Indian,4.9,$$$$,B
+Fiesta Corner,Midtown,Mexican,4.7,$$$$,C
