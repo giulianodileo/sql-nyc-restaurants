@@ -8,21 +8,18 @@ Goal: practice querying, ranking, filtering, and just having some fun with SQL.
 
 ## 🗂 Project Structure
 
-sql-nyc-restaurants/
-│
-├── data/
-│ ├── nyc_rest.db #Created SQLite database
-│
-├── queries/
-│ ├── exploration.sql # exploratory queries
-│ ├── top_3_per_price.sql # top 3 per price tier
-│ └── best_asian_cuisine_neigh.sql # best per Asian cuisine
-│
-├── notebooks/
-│ ├── analysis.ipynb # main SQL exploration + results
-│ └── nyc_rest_data_creation.ipynb # dataset creation
-│
-└── README.md
+- sql-nyc-restaurants/
+  - data/
+    - nyc_rest.db — created SQLite database
+  - queries/
+    - exploration.sql — exploratory queries
+    - top_3_per_price.sql — top 3 per price tier
+    - best_asian_cuisine_neigh.sql — best per Asian cuisine
+  - notebooks/
+    - analysis.ipynb — main SQL exploration + results
+    - nyc_rest_data_creation.ipynb — dataset creation
+  - README.md
+
 
 ---
 
